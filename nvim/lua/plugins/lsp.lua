@@ -65,7 +65,7 @@ return {
 						build = {
 							executable = "latexmk",
 							args = { "-pdf", "-interaction=nonstopmode", "-synctex=1", "-outdir=out" },
-							onSave = true,
+							onSave = false, -- VimTeX builds the PDF
 						},
 						forwardSearch = {
 							executable = "skim",
