@@ -77,6 +77,10 @@ ln -sf  "$DOTFILES_DIR/vimrc"        "$HOME/.vimrc"
 # on every launch so drift self-heals.
 "$DOTFILES_DIR/claude/sync-settings.sh"
 
+# CLAUDE.md holds the rules Claude follows in every session.
+mkdir -p "$HOME/.claude"
+ln -sf "$DOTFILES_DIR/claude/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
+
 echo "==> Configuring git..."
 git config --global user.name "Ahmed Siddiqui"
 if [ "$PROFILE" = work ]; then
